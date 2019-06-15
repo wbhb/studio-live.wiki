@@ -20,3 +20,6 @@
 * scrollable section will show items
 * small items (single beat/single bar) will be round pips, like `wbhb-tempo-adjust` drag handle. Will display like longer items on hover
 * longer items (multi beat/multi bar) will have same pip, and elongated obround section, displaying data
+
+## Properties
+* `items` an array of `Item` objects
